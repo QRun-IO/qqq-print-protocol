@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1-rc.1
+
+Release-pipeline candidate: no schema, fixture or wire change from 1.1.0. The
+first release built and published by Gitea CI from the tag (bundle, `SHA256SUMS`
+and these notes), replacing the hand-published Gitea release and the retired
+GitHub release with attestation.
+
 ## 1.1.0
 
 Additive contract for printing semantic extension **2.4.0**. Wire payload stays
